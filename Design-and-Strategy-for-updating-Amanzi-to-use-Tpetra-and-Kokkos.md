@@ -1,0 +1,111 @@
+After the week of hacking on the branch `hackathon-operators`, we have:
+
+1. Updated Amanzi to a new Trilinos, and added compile time flags to build Trilinos with Cuda enabled.
+2. A working mini-app based upon `src/state/state_dag` unit test on Tpetra vectors executing on a GPU using Cuda and Cuda UVM.
+3. Up to state (except vis/checkpoint/observations) but not operators, updated to use `Teuchos::Comm`, `Tpetra::Map`, and `Tpetra::MultiVector` / `Kokkos::View` of vectors.
+
+This effort illuminated a few issues with our current strategies, and a few not-so-clear helper classes which are described and documented below.  The below is a discussion of the issues and a list of tasks to do this in the full source code.
+
+Pointers and typedefs
+-----------------------
+First, the use of templates in Kokkos and Tpetra suggests the use of typedefs to hide a lot of the scariness from most users, and also to provide the opportunity to swap these in or out later.  In the mini-app, we introduced typedefs of three types:
+
+* `Obj_type`  (i.e. `using MultiVector_type = Tpetra::MultiVector<>;`  # a multivector with `int` indices and `double` values.
+* `Obj_type_ptr` (i.e. `using MultiVector_ptr_type = Teuchos::RCP<MultiVector_type>;`)
+* `ConstObj_type` (i.e. `using ConstMultiVector_type = const Tpetra::MultiVector<>;`)
+* `ConstObj_ptr_type` (i.e. `using ConstMultiVector_ptr_type = Teuchos::RCP<ConstMultiVector_type>;`)
+
+This allows swapping of both object type (i.e. `Tpetra::MultiVector<int,double> --> Tpetra::MultiVector<long long,double>` and pointer type (i.e. Teuchos::RCP --> std::shared_ptr).
+
+These were added in `src/utils/AmanziTypes.hh`
+
+Templates make compilation take longer.  To avoid the impact of this as much as possible, we must be more careful about using forward declarations wherever possible, and only `#include` the header file when absolutely necessary.  Toward this end, we have only included the forward declarations in `AmanziTypes.hh`.  Therefore, when you do more than pass around pointers of these types, you actually have to include the Tpetra file (i.e. in most cc files, but hopefully few hh files.)
+
+Mesh
+------
+First, all constructors, etc, need to be updated to use Teuchos::Comm.  This is straightforward, and typedefs in
+
+
+
+Models 
+--------
+Note this depends upon some template types that are likely defined in DataStructuresTypes or AmanziTypes or somewhere:
+
+```c++
+template<class DeviceType>
+using output_vector_type = Kokkos::View<double*, DeviceType>;
+
+template<class DeviceType>
+using input_vector_type = Kokkos::View<const double*, DeviceType>;
+```
+
+This is what a USER would write to do a Model
+
+```c++
+template<class DeviceType>
+class Model  {
+public:
+  Model (output_vector_type<DeviceType> G,
+	 input_vector_type<DeviceType> G1,
+	 Teuchos::ParameterList& params) :
+    G (G),
+    G1 (G1),
+    alpha (params.get ("alpha", 0.0)),
+    beta (params.get ("beta", 0.0)),
+    gamma (params.get ("gamma", 0.0))
+  {}
+
+  KOKKOS_INLINE_FUNCTION void operator() (const int i) const {
+    G(i) = G1(i) + alpha * beta + gamma;
+  }
+    
+  class dGdG1 {};
+  KOKKOS_INLINE_FUNCTION void operator() (dAdB, const int i) const {
+    G(i) = 1.0;
+  }
+
+private:
+  output_vector_type<DeviceType> G;
+  input_vector_type<DeviceType> G1;
+  double alpha, beta, gamma;
+};
+```
+
+
+Evaluators
+------------
+
+This is what a DEVELOPER would write to get an evaluator in...
+
+```c++
+// Here's framework function (not for physics developers to write) that
+// runs a model on the given device (GPU or CPU).
+template<template<class DeviceType> class Model>
+void runModel (const std::string& kernelName,
+	       Model<DeviceType>& model,
+	       const int beg, const int end)
+{
+  using execution_space = typename DeviceType::execution_space;
+  using range = Kokkos::RangePolicy<execution_space, int>;
+  Kokkos::parallel_for (kernelName, range (beg, end), model);
+}
+```
+
+
+
+
+CPU-ONLY Models and evaluators
+--------------------------------------
+
+```c++
+// Here's framework code for running a CPU-only, sequential model.
+template<class ModelType>
+void runCpuOnlyModel (const std::string& kernelName,
+		      ModelType& model,
+		      const int beg, const int end)
+{
+  for (int i = beg; i < end; ++i) {
+    model(i);
+  }
+}
+```
