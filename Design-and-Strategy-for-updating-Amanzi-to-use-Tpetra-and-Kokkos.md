@@ -109,3 +109,20 @@ void runCpuOnlyModel (const std::string& kernelName,
   }
 }
 ```
+
+
+Running on Ascent
+-----------------------
+Tell things to use nvcc_wrapper and set CUDA flags appropriately.
+```
+export OMPI_CXX=${amanzi_base}/amanzi/repos/${reponame}/tools/config/nvcc_wrapper
+export CUDA_LAUNCH_BLOCKING=1
+export CUDA_MANAGED_FORCE_DEVICE_ALLOC=1
+```
+These go in my modulefile.
+
+
+```
+module load amanzi/kokkos
+jsrun -n 1 -g 1 ./state_dag_evaluator
+```
