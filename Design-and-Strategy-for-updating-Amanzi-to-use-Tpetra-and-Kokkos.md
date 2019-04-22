@@ -1,3 +1,24 @@
+# Sub-tasks for Task 4 of ExaSheds:
+
+- mesh cache   (Julien) 
+- Op data structures   (Ethan w/ Irina)
+- Operator::apply  (matrix free)    (Ethan w/ Irina)
+- Matrix assembly and SuperMap     (Ethan w/ Irina)
+- physics models--> models/functors (can we code generate?)  (Ethan)
+- PKs --> Kokkos friendly PKs (e.g. ErrorNorm(), limiters/globalization/upwinding) (Ethan)
+- evaluators --> Kokkos enabled evaluators (can we standardize through templates?)   (Ethan & Julien)
+- multi-model evaluators --> Kokkos enabled multi-model evaluator  (Julien)
+- multi-function on meshes --> Kokkos multi-function on meshes (Julien)
+- preconditioning / linear solvers  (David w/ Irina)
+- iterative solvers, nonlinear solvers, time integration (Ethan)
+- kernel fusion / chunking / performance  (Julien as time permits/reach goal)
+
+# Staged prototypes and tests
+
+
+
+-----------
+
 After the week of hacking on the branch `hackathon-operators`, we have:
 
 1. Updated Amanzi to a new Trilinos, and added compile time flags to build Trilinos with Cuda enabled.
