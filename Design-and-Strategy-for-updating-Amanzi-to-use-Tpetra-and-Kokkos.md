@@ -22,7 +22,7 @@
 After the week of hacking on the branch `hackathon-operators`, (since merged into `tpetra` branch) we have:
 
 1. Updated Amanzi to a new Trilinos, and added compile time flags to build Trilinos with Cuda enabled.
-2. A working mini-app based upon `src/state/state_dag` unit test on Tpetra vectors executing on a GPU using Cuda and Cuda UVM.
+2. A working mini-app based upon `src/state/test/state_dag` unit test on Tpetra vectors executing on a GPU using Cuda and Cuda UVM.  This was done on `src/state/test/state_dag_evaluator.cc` on the `tpetra` branch
 3. Up to state (except vis/checkpoint/observations) but not operators, updated to use `Teuchos::Comm`, `Tpetra::Map`, and `Tpetra::MultiVector` / `Kokkos::View` of vectors.
 
 This effort illuminated a few issues with our current strategies, and a few not-so-clear helper classes which are described and documented below.  The below is a discussion of the issues and a list of tasks to do this in the full source code.
