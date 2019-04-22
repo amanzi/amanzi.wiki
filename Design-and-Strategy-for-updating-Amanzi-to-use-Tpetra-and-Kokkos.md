@@ -1,5 +1,6 @@
 # Sub-tasks for Task 4 of ExaSheds:
 
+- SuperBuild updates to build the right version of Trilinos with the right architecture options (David)
 - mesh cache   (Julien) 
 - Op data structures   (Ethan w/ Irina)
 - Operator::apply  (matrix free)    (Ethan w/ Irina)
@@ -15,6 +16,49 @@
 
 # Staged prototypes and tests
 
+
+# Building Amanzi for Tpetra
+
+## on OSX with Homebrew, this has worked for me...
+
+```
+./bootstrap.sh \
+    --debug \
+    --relwithdebinfo_tpls \
+    --debug_trilinos \
+    --parallel=8 \
+    --tools-mpi=openmpi --with-mpi=/usr/local/Cellar/open-mpi/3.1.3/ \
+    --tpl-build-dir=${AMANZI_TPLS_BUILD_DIR} --tpl-install-prefix=${AMANZI_TPLS_DIR} \
+    --tpl-config-file=${AMANZI_TPLS_DIR}/share/cmake/amanzi-tpl-config.cmake \
+    --amanzi-build-dir=${AMANZI_BUILD_DIR} --amanzi-install-prefix=${AMANZI_DIR} \
+    --tpl-download-dir=${ATS_BASE}/amanzi-tpls/Downloads/ \
+    --disable-structured \
+    --disable-stk-mesh \
+    --disable-petsc \
+    --disable-alquimia \
+    --disable-physics
+```
+
+## On Summit, this needs:
+
+```
+./bootstrap.sh \
+    --debug \
+    --relwithdebinfo_tpls \
+    --debug_trilinos \
+    --parallel=8 \
+    --tools-mpi=??? --with-mpi=??? \
+    --tpl-build-dir=${AMANZI_TPLS_BUILD_DIR} --tpl-install-prefix=${AMANZI_TPLS_DIR} \
+    --tpl-config-file=${AMANZI_TPLS_DIR}/share/cmake/amanzi-tpl-config.cmake \
+    --amanzi-build-dir=${AMANZI_BUILD_DIR} --amanzi-install-prefix=${AMANZI_DIR} \
+    --tpl-download-dir=${ATS_BASE}/amanzi-tpls/Downloads/ \
+    --disable-structured \
+    --disable-stk-mesh \
+    --disable-petsc \
+    --disable-alquimia \
+    --disable-physics \
+    --arch=Summit                  <---- not implemented!
+```
 
 
 # Hackathon Progress
