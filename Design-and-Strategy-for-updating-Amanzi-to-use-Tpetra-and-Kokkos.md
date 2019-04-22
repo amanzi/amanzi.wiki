@@ -17,9 +17,9 @@
 
 
 
------------
+# Hackathon Progress
 
-After the week of hacking on the branch `hackathon-operators`, we have:
+After the week of hacking on the branch `hackathon-operators`, (since merged into `tpetra` branch) we have:
 
 1. Updated Amanzi to a new Trilinos, and added compile time flags to build Trilinos with Cuda enabled.
 2. A working mini-app based upon `src/state/state_dag` unit test on Tpetra vectors executing on a GPU using Cuda and Cuda UVM.
