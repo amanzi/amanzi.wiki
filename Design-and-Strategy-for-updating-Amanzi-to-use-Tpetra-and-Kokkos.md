@@ -1,18 +1,18 @@
 # Sub-tasks for Task 4 of ExaSheds:
 
-- SuperBuild updates to build the right version of Trilinos with the right architecture options (David)
-- mesh cache   (Julien) 
-- Op data structures   (Ethan w/ Irina)
-- Operator::apply  (matrix free)    (Ethan w/ Irina)
-- Matrix assembly and SuperMap     (Ethan w/ Irina)
-- physics models--> models/functors (can we code generate?)  (Ethan)
-- PKs --> Kokkos friendly PKs (e.g. ErrorNorm(), limiters/globalization/upwinding) (Ethan)
-- evaluators --> Kokkos enabled evaluators (can we standardize through templates?)   (Ethan & Julien)
-- multi-model evaluators --> Kokkos enabled multi-model evaluator  (Julien)
-- multi-function on meshes --> Kokkos multi-function on meshes (Julien)
-- preconditioning / linear solvers  (David w/ Irina)
-- iterative solvers, nonlinear solvers, time integration (Ethan)
-- kernel fusion / chunking / performance  (Julien as time permits/reach goal)
+- #300 SuperBuild updates to build the right version of Trilinos with the right architecture options (David)
+- #301 mesh cache   (Julien) 
+- #302 Op data structures   (Ethan w/ Irina)
+- #302 Operator::apply  (matrix free)    (Ethan w/ Irina)
+- #302 Matrix assembly and SuperMap     (Ethan w/ Irina)
+- #303 physics models--> models/functors (can we code generate?)  (Ethan)
+- #304 PKs --> Kokkos friendly PKs (e.g. ErrorNorm(), limiters/globalization/upwinding) (Ethan)
+- #305 evaluators --> Kokkos enabled evaluators (can we standardize through templates?)   (Ethan & Julien)
+- #306 multi-model evaluators --> Kokkos enabled multi-model evaluator  (Julien)
+- #307 multi-function on meshes --> Kokkos multi-function on meshes (Julien)
+- #308 preconditioning / linear solvers  (David w/ Irina)
+- #309 iterative solvers, nonlinear solvers, time integration (Ethan)
+- #310 kernel fusion / chunking / performance  (Julien as time permits/reach goal)
 
 # Staged prototypes and tests
 
