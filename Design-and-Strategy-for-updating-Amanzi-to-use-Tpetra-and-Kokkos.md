@@ -38,6 +38,21 @@ and the following evaluators:
 
 # Building Amanzi for Tpetra
 
+NOTE: Currently branch tpetra downloads and builds Trilinos 12.14.  This is not sufficient for our work -- we'll need to be on master.  But SuperBuild has no way of downloading git repos and using them directly (see #300).  In the meantime, you have to start running bootstrap (until it is building trilinos).  Then do the following:
+
+```
+cd $AMANZI_TPLS_BUILD_DIR/trilinos
+rm -rf trilinos-12-14-1-source trilinos-12-14-1-build
+git clone http://github.com/trilinos/Trilinos.git trilinos-12-14-1-source
+cd trilinos-12-14-1-build
+cmake -C../tmp/trilinos-cache-Release.cmake ../trilinos-12-14-1-source
+make -j10
+make install
+```
+
+Then you can re-run bootstrap to get the rest of the TPLs built and continue to build Amanzi.
+
+
 ## on OSX with Homebrew, this has worked for me...
 
 ```
