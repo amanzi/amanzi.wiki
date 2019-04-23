@@ -17,6 +17,25 @@
 # Staged prototypes and tests
 
 
+# Physics Plan
+The base set of physics needed for examples for Tasks 4 & 6 are Richards equation in the subsurface and Diffusion Wave equation on the surface.  This requires the following PKs:
+
+- `$ATS_SRC_DIR/src/pks/flow/richards`
+- `$ATS_SRC_DIR/src/pks/flow/overland_pressure`
+- `$ATS_SRC_DIR/src/pks/mpc/mpc_coupled_water`
+
+and the following evaluators:
+
+- functions (constant density, viscosity, piecewise constant porosity, permeability, source terms)
+- WRM van Genuchten (saturation, rel perm), upwinded rel perm
+- water content
+- surface water content
+- ponded depth
+- overland conductivity, upwinded overland conductivity
+- elevation
+- slope
+
+
 # Building Amanzi for Tpetra
 
 ## on OSX with Homebrew, this has worked for me...
