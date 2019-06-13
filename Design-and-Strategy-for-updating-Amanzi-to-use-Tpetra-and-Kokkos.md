@@ -67,7 +67,7 @@ Then you can re-run bootstrap to get the rest of the TPLs built and continue to 
     --amanzi-build-dir=${AMANZI_BUILD_DIR} --amanzi-install-prefix=${AMANZI_DIR} \
     --tpl-download-dir=${ATS_BASE}/amanzi-tpls/Downloads/ \
     --disable-structured \
-    --disable-stk-mesh \
+    --disable-stk_mesh \
     --disable-petsc \
     --disable-alquimia \
     --disable-physics
@@ -87,7 +87,7 @@ Then you can re-run bootstrap to get the rest of the TPLs built and continue to 
     --amanzi-build-dir=${AMANZI_BUILD_DIR} --amanzi-install-prefix=${AMANZI_DIR} \
     --tpl-download-dir=${ATS_BASE}/amanzi-tpls/Downloads/ \
     --disable-structured \
-    --disable-stk-mesh \
+    --disable-stk_mesh \
     --disable-petsc \
     --disable-alquimia \
     --disable-physics \
