@@ -37,7 +37,7 @@ export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:~/amanzi/install/tools/lib
 ```
 - The default compiler used by NVCC in Kokkos must point to the mpicxx used for installation:
 ```{engine='bash'}
-export NVCC_WRAPPER_DEFAULT_COMPILER=~/amanzi/install/tools/bin/mpicxx
+export NVCC_WRAPPER_DEFAULT_COMPILER=mpicxx
 ```
 - Some environment variables used by Kokkos to run on GPU
 ```{engine='bash'}
