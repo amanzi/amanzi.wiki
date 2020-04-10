@@ -8,7 +8,8 @@ The Amanzi XML input file specification version 2.1 is written using XML Schema 
 ### Validator in a Jar
 
 #### Downloading
-To aid users in developing their input files outside of Akuna, the validator developed within Akuna has been made into a stand alone Java jar. Download and untar the compressed tar file linked here AmanziReader.tar.gz. 
+To aid users in developing their input files outside of Akuna, the validator developed within Akuna has been made into a stand alone Java jar. Download and untar the compressed tar file linked here 
+[AmanziReader.tar.gz](files/schema/AmanziReader.tar.gz). 
 
 #### Directory Structure and current schema file (amanzi.xsd)
 The directory structure contains the file AmanziReader/resources/amanzi.xsd. This is the Amanzi input file schema that will be used by the validator. To ensure that you are validating against the most recent version of the schema either replace this file with the schema file (or soft link to the schema file) from your installation of Amanzi located in
