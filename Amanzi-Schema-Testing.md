@@ -36,6 +36,9 @@ Note you can edit the input file in the window directly to experiment with corre
 ## Amanzi XML Synchronizing the Schema and Input Specification
 The goal of this section is to identify and document inconsistencies and proposed changes to the input specification and corresponding shema.  We have two github issues related to the schema:
 
-Verify input files pass the schema check:  #244
-Track updates and testing of the schema: #246
+ * Verify input files pass the schema check: [#244](https://github.com/amanzi/amanzi/issues/244)
+ * Track updates and testing of the schema: [#246](https://github.com/amanzi/amanzi/issues/246)
+
+
+
 
