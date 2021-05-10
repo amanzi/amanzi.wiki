@@ -52,7 +52,20 @@ To use the script to run the tutorial problem, the script encapsulates most of t
 And you should see the output of the Amanzi run on your screen.  For more information about the tutorial problems, please refer to the User Guide.
 
 
-
-
 ## Developers
+
+### Debugging with the latest Continuous Integration (CI) image
+
+A common challenge for developers is ensuring all the tests are passing, particularly in the CI build.  To help developers with this task we push the latest image from the CI build/test on each branch to docker hub.  The naming convention is straightforward,
+
+     metsi/ats:<branch_name>-latest
+
+with the one caveat that the <branch_name> has any "/" converted to "--", since the "/" character is not allowed in Docker image tags.
+
+To start a container with an interactive shell to debug a failing test, use _docker run_.  For example, if the problem is on the master branch,
+
+     docker run -it --rm metsi:master-latest /bin/bash
+
+Here the "-it" option gives you an interactive session with a tty.
+
 
