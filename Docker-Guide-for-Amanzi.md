@@ -1,4 +1,4 @@
-#Docker Guide for Amanzi
+# Docker Guide for Amanzi
 
 ## Users 
 
@@ -46,8 +46,10 @@ To run in parallel with mpirun the command would be,
 
 To use the script to run the tutorial problem, the script encapsulates most of the arguments,
 
-    cd 
+    cd <path-to-amanzi-repo>/doc/tutorial/saturated
+    ../../../Docker/run-amanzi-docker --xml_file=amanzi_steady_linear-isv2.xml
 
+And you should see the output of the Amanzi run on your screen.  For more information about the tutorial problems, please refer to the User Guide.
 
 
 
