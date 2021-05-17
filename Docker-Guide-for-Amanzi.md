@@ -37,13 +37,13 @@ If we define a few environment variables the use of these options in the _docker
     CONT_PWD=/home/amanzi_usr/work
 
 leads to a command like,
-
-    docker run --rm -v $HOST_MNT:$CONT_MNT:delegated -w $CONT_PWD metsi/amanzi:latest amanzi --xml_file=<XML_INPUT_FILE>
-
+```
+docker run --rm -v $HOST_MNT:$CONT_MNT:delegated -w $CONT_PWD metsi/amanzi:latest amanzi --xml_file=<XML_INPUT_FILE>
+```
 To run in parallel with mpirun the command would be,
-
-    docker run --rm -v $HOST_MNT:$CONT_MNT:delegated -w $CONT_PWD metsi/amanzi:latest mpirun -n 4 amanzi --xml_file=<XML_INPUT_FILE>
-
+```
+docker run --rm -v $HOST_MNT:$CONT_MNT:delegated -w $CONT_PWD metsi/amanzi:latest mpirun -n 4 amanzi --xml_file=<XML_INPUT_FILE>
+```
 To use the script to run the tutorial problem, the script encapsulates most of the arguments,
 
     cd <path-to-amanzi-repo>/doc/tutorial/saturated
