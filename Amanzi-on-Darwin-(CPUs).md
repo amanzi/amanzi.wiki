@@ -1,5 +1,3 @@
-# Amanzi on Darwin (CPUs)
-
 There are a couple of quirks with builds on Darwin, including uncertainty on which mpi and compiler to use, and trouble with setting the runtime path in the shared libraries - meaning we need to set the LD_LIBRARY_PATH after we build. 
 
 ## Login
