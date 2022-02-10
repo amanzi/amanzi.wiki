@@ -64,8 +64,26 @@ with the one caveat that the <branch_name> has any "/" converted to "--", since 
 
 To start a container with an interactive shell to debug a failing test, use _docker run_.  For example, if the problem is on the master branch,
 
-     docker run -it --rm metsi:master-latest /bin/bash
+     docker run -it --rm --pull=always metsi:master-latest /bin/bash
 
-Here the "-it" option gives you an interactive session with a tty.
+Here the "-it" option gives you an interactive session with a tty, and the pull=always ensures that you pull the latest container from docker hub.
 
+### Actual debugging inside the container.
 
+Sometimes just running the tests isn't enough.  The container is kept very minimalistic for the sake of faster downloads.  To get gdb or other tools inside the container, one must attach to a root shell within the container (sudo is not an option).  Start the container as above:
+
+    docker run -it --rm --pull=always metsi:master-latest /bin/bash
+
+Then, on another terminal, find the container you are on:
+
+    docker container ls -a
+
+Given the container ID, attach a root terminal:
+
+    docker exec -it -u root <CONTAINER_ID> /bin/bash
+
+Or, if you're only running one container for master-latest,
+
+    docker exec -it -u root `docker container ls -a | grep master-latest | cut -d' ' -f 1` /bin/bash
+
+In the resulting terminal, one can `apt-get install gdb` or similar, and then use it in the first container command prompt.
