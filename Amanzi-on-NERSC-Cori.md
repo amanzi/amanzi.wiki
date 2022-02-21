@@ -68,6 +68,44 @@ Currently Loaded Modulefiles:
 
 ### bootstrap.sh - NERSC options
 
-Create a directory for the TPLs build 
+Create a directory for the TPLs build and use bootstrap.sh to build the TPLs. Since I have a several builds I'm working on, I have some scripts that help create verbose directory names and hierarchies for my installation.  This is not necessary for most developers, and I suggest you do whatever works (and is easiest) for you.  Here's the list of options I pass to bootstrap.sh
 
+```
+opt:  --parallel=6
+opt:  --opt
+opt:  --with-mpi=/opt/cray/pe/mpt/7.7.10/gni/mpich-gnu/8.2
+opt:  --disable-build_amanzi
+opt:  --disable-build_user_guide
+opt:  --enable-shared
+opt:  --arch=NERSC
+opt:  --with-c-compiler=/opt/cray/pe/craype/2.6.2/bin/cc
+opt:  --with-cxx-compiler=/opt/cray/pe/craype/2.6.2/bin/CC
+opt:  --with-fort-compiler=/opt/cray/pe/craype/2.6.2/bin/ftn
+opt:  --enable-silo
+opt:  --enable-alquimia
+opt:  --enable-pflotran
+opt:  --enable-crunchtope
+opt:  --tpl-install-prefix=/project/projectdirs/m1012/amanzi/tpls/install/cori/mpich2-7.7.10-gnu-8.3.0/Release-0.98.2-shared
+opt:  --tpl-build-dir=/global/homes/m/moulton/amanzi-tpls/cori/gcc-TPLs-0.98.2-shared-2022
+opt:  --tpl-download-dir=/project/projectdirs/m1012/amanzi/tpls/Downloads
+```
 
+Note what's critical, are the following options,
+
+```
+--with-mpi=/opt/cray/pe/mpt/7.7.10/gni/mpich-gnu/8.2
+--with-c-compiler=/opt/cray/pe/craype/2.6.2/bin/cc
+--with-cxx-compiler=/opt/cray/pe/craype/2.6.2/bin/CC
+--with-fort-compiler=/opt/cray/pe/craype/2.6.2/bin/ftn
+--enable-shared
+--arch=NERSC
+```
+
+Where the compiler full paths/names were obtained with `which cc`, `which CC`, and `which ftn`, respectively.
+Also note that I'm using common project space for the TPL tarball downloads,
+
+```
+--tpl-download-dir=/project/projectdirs/m1012/amanzi/tpls/Downloads
+```
+
+This is optional, but saves time and space for you.
