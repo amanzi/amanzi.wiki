@@ -106,8 +106,14 @@ Note what's critical, are the following options,
 --arch=NERSC
 ```
 
-Where the compiler full paths/names were obtained with `which cc`, `which CC`, and `which ftn`, respectively.
-Also note that I'm using common project space for the TPL tarball downloads,
+Where the compiler full paths/names were obtained with `which cc`, `which CC`, and `which ftn`, respectively. Also, note that the `--arch=NERSC` sets the following additional flags for our cmake
+```
+Setting ARCH:        NERSC
+ARCH TPL OPTIONS     =  -DAMANZI_ARCH:STRING=NERSC -DMPI_EXEC:STRING=srun -DMPI_EXEC_NUMPROCS_FLAG:STRING=-n -DPREFER_STATIC_LIBRARIES:BOOL=0 -DBUILD_STATIC_EXECUTABLES:BOOL=0
+ARCH AMANZI OPTIONS  =  -DTESTS_REQUIRE_MPIEXEC:BOOL=1 -DTESTS_REQUIRE_FULLPATH:BOOL=1
+```
+
+Finally, note that I'm using common project space for the TPL tarball downloads,
 
 ```
 --tpl-download-dir=/project/projectdirs/m1012/amanzi/tpls/Downloads
