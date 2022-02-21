@@ -65,6 +65,11 @@ Currently Loaded Modulefiles:
  12) ugni/6.0.14.0-7.0.1.1_7.63__ge78e5b0.ari         25) AmanziTools/2.3
  13) pmi/5.0.14
 ```
+Note that the ``AmanziTools/2.3` module also sets the cray build environment to use dynamic linking (shared libraries)
+```
+CRAYPE_LINK_TYPE=dynamic
+```
+Amanzi (and probably any sizable application) cannot be linked statically on Cori (long story around Cray Hugepages libraries).
 
 ### bootstrap.sh - NERSC options
 
