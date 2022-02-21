@@ -120,3 +120,16 @@ Finally, note that I'm using common project space for the TPL tarball downloads,
 ```
 
 This is optional, but saves time and space for you.
+
+### BLAS/LAPACK - Cray's Scientific Library
+
+We have customized `FindBLAS.cmake` and `FindLAPACK.cmake` in a few small but important ways.  In this case they are able to find the BLAS and LAPACK libraries that are provided by the Cray Scientific Library:
+
+```
+-- Found BLAS: /opt/cray/pe/libsci/19.06.1/GNU/8.1/haswell/lib/libsci_gnu.so
+-- >>> Amanzi: BLAS_LIBRARIES = /opt/cray/pe/libsci/19.06.1/GNU/8.1/haswell/lib/libsci_gnu.so
+-- Found LAPACK: /opt/cray/pe/libsci/19.06.1/GNU/8.1/haswell/lib/libsci_gnu.so;/opt/cray/pe/libsci/19.06.1/GNU/8.1/haswell/lib/libsci_gnu.so
+-- >>> Amanzi: LAPACK_LIBRARIES = /opt/cray/pe/libsci/19.06.1/GNU/8.1/haswell/lib/libsci_gnu.so;/opt/cray/pe/libsci/19.06.1/GNU/8.1/haswell/lib/libsci_gnu.so
+```
+And we have confirmed that these libraries are passed to, and used by, all of the TPLs.
+
