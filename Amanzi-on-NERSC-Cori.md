@@ -133,3 +133,12 @@ We have customized `FindBLAS.cmake` and `FindLAPACK.cmake` in a few small but im
 ```
 And we have confirmed that these libraries are passed to, and used by, all of the TPLs.
 
+### TPL build
+
+With all the above setup in place, just use bootstrap.sh and provide the necessary options.  Using the options listed above, my build completed and provided the following message:
+
+```
+[Mon Feb 21 11:04:15 PST 2022] TPL build complete
+[Mon Feb 21 11:04:15 PST 2022] For future Amanzi builds use /project/projectdirs/m1012/amanzi/tpls/install/cori/mpich2-7.7.10-gnu-8.3.0/Release-0.98.2-shared/share/cmake/amanzi-tpl-config.cmake
+```
+Note, your Amanzi build will need that configuration file to ensure that it can find all the TPLs we just built.
