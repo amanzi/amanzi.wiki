@@ -23,4 +23,9 @@ I/O: `+silo`
 
 **Notes**
 
-See also [ISSUE#643](https://github.com/amanzi/amanzi/issues/643)
+On Darwin, the module `openmpi/4.1.2-gcc_11.2.0` was loaded. 
+
+The explicit dependency on the above module was always requested during the installation, doing `^openmpi@4.1.2`
+
+
+See also [ISSUE#643](https://github.com/amanzi/amanzi/issues/643) for further info.
