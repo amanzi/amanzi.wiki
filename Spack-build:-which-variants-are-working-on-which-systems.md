@@ -1,7 +1,7 @@
 | Variant      | Darwin | Cori (NERSC) | Laptop | T5 |
 | :---         |     :---:      |     :---:      | :---:      |     ---: |
 | Default   | <ul><li>[x] works</li><li>[ ] does not work</li></ul> | <ul><li>[ ] works</li><li>[ ] does not work</li></ul>     | <ul><li>[ ] works</li><li>[ ] does not work</li></ul>    | <ul><li>[ ] works</li><li>[ ] does not work</li></ul>    |
-| Static   | <ul><li>[ ] works</li><li>[x] does not work</li></ul> | <ul><li>[ ] works</li><li>[ ] does not work</li></ul>     | <ul><li>[ ] works</li><li>[ ] does not work</li></ul>    | <ul><li>[ ] works</li><li>[ ] does not work</li></ul>    |
+| Static   | <ul><li>[ ] works</li><li>[x] does not work</li></ul> | N/A     | <ul><li>[ ] works</li><li>[ ] does not work</li></ul>    | <ul><li>[ ] works</li><li>[ ] does not work</li></ul>    |
 | Geochemistry   | <ul><li>[x] works</li><li>[ ] does not work</li></ul> | <ul><li>[ ] works</li><li>[ ] does not work</li></ul>     | <ul><li>[ ] works</li><li>[ ] does not work</li></ul>    | <ul><li>[ ] works</li><li>[ ] does not work</li></ul>    |
 | Structured   | <ul><li>[x] works</li><li>[ ] does not work</li></ul> | <ul><li>[ ] works</li><li>[ ] does not work</li></ul>     | <ul><li>[ ] works</li><li>[ ] does not work</li></ul>    | <ul><li>[ ] works</li><li>[ ] does not work</li></ul>    |
 | ATS Physics   | <ul><li>[x] works</li><li>[ ] does not work</li></ul> | <ul><li>[ ] works</li><li>[ ] does not work</li></ul>     | <ul><li>[ ] works</li><li>[ ] does not work</li></ul>    | <ul><li>[ ] works</li><li>[ ] does not work</li></ul>    |
