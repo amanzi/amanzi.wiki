@@ -1,11 +1,11 @@
 | Variant      | Darwin | Cori (NERSC) | Laptop | T5 |
 | :---         |     :---:      |     :---:      | :---:      |     ---: |
-| Default   | <ul><li>[x] works</li><li>[ ] does not work</li></ul> | <ul><li>[ ] works</li><li>[ ] does not work</li></ul>     | <ul><li>[ ] works</li><li>[ ] does not work</li></ul>    | <ul><li>[ ] works</li><li>[ ] does not work</li></ul>    |
-| Static   | <ul><li>[ ] works</li><li>[x] does not work</li></ul> | N/A     | <ul><li>[ ] works</li><li>[ ] does not work</li></ul>    | <ul><li>[ ] works</li><li>[ ] does not work</li></ul>    |
-| Geochemistry   | <ul><li>[x] works</li><li>[ ] does not work</li></ul> | <ul><li>[ ] works</li><li>[ ] does not work</li></ul>     | <ul><li>[ ] works</li><li>[ ] does not work</li></ul>    | <ul><li>[ ] works</li><li>[ ] does not work</li></ul>    |
-| Structured   | <ul><li>[x] works</li><li>[ ] does not work</li></ul> | <ul><li>[ ] works</li><li>[ ] does not work</li></ul>     | <ul><li>[ ] works</li><li>[ ] does not work</li></ul>    | <ul><li>[ ] works</li><li>[ ] does not work</li></ul>    |
-| ATS Physics   | <ul><li>[x] works</li><li>[ ] does not work</li></ul> | <ul><li>[ ] works</li><li>[ ] does not work</li></ul>     | <ul><li>[ ] works</li><li>[ ] does not work</li></ul>    | <ul><li>[ ] works</li><li>[ ] does not work</li></ul>    |
-| I/O    | <ul><li>[x] works</li><li>[ ] does not work</li></ul> | <ul><li>[ ] works</li><li>[ ] does not work</li></ul>     | <ul><li>[ ] works</li><li>[ ] does not work</li></ul>    | <ul><li>[ ] works</li><li>[ ] does not work</li></ul>    |
+| Default   | <ul><li>[x] builds</li><li>[ ] tests pass </li></ul> |  <ul><li>[ ] builds</li><li>[ ] tests pass </li></ul>    |  <ul><li>[ ] builds</li><li>[ ] tests pass </li></ul>   |   <ul><li>[ ] builds</li><li>[ ] tests pass </li></ul>    |
+| Static   | <ul><li>[ ] builds</li><li>[ ] tests pass </li></ul> |  N/A  |  <ul><li>[ ] builds</li><li>[ ] tests pass </li></ul>   |  <ul><li>[ ] builds</li><li>[ ] tests pass </li></ul>   |
+| Geochemistry   | <ul><li>[x] builds</li><li>[ ] tests pass </li></ul> |  <ul><li>[ ] builds</li><li>[ ] tests pass </li></ul>    |  <ul><li>[ ] builds</li><li>[ ] tests pass </li></ul>   |  <ul><li>[ ] builds</li><li>[ ] tests pass </li></ul>   |
+| Structured   | <ul><li>[x] builds</li><li>[ ] tests pass </li></ul> |  <ul><li>[ ] builds</li><li>[ ] tests pass </li></ul>    |  <ul><li>[ ] builds</li><li>[ ] tests pass </li></ul>   |  <ul><li>[ ] builds</li><li>[ ] tests pass </li></ul>   |
+| ATS Physics   | <ul><li>[x] builds</li><li>[ ] tests pass </li></ul> |  <ul><li>[ ] builds</li><li>[ ] tests pass </li></ul>    |  <ul><li>[ ] builds</li><li>[ ] tests pass </li></ul>   |  <ul><li>[ ] builds</li><li>[ ] tests pass </li></ul>   |
+| I/O   | <ul><li>[x] builds</li><li>[ ] tests pass </li></ul> |  <ul><li>[ ] builds</li><li>[ ] tests pass </li></ul>    |  <ul><li>[ ] builds</li><li>[ ] tests pass </li></ul>   |  <ul><li>[ ] builds</li><li>[ ] tests pass </li></ul>   |
 
 **Legend**
 
