@@ -2,7 +2,7 @@
 | :---         |     :---:      |     :---:      | :---:      |     ---: |
 | Default   | <ul><li>[x] builds</li><li>[ ] tests pass </li></ul> |  <ul><li>[x] builds</li><li>[ ] tests pass </li></ul>    |  <ul><li>[ ] builds</li><li>[ ] tests pass </li></ul>   |   <ul><li>[ ] builds</li><li>[ ] tests pass </li></ul>    |
 | Static   | <ul><li>[ ] builds</li><li>[ ] tests pass </li></ul> |  N/A  |  <ul><li>[ ] builds</li><li>[ ] tests pass </li></ul>   |  <ul><li>[ ] builds</li><li>[ ] tests pass </li></ul>   |
-| Geochemistry   | <ul><li>[x] builds</li><li>[ ] tests pass </li></ul> |  <ul><li>[ ] builds</li><li>[ ] tests pass </li></ul>    |  <ul><li>[ ] builds</li><li>[ ] tests pass </li></ul>   |  <ul><li>[ ] builds</li><li>[ ] tests pass </li></ul>   |
+| Geochemistry   | <ul><li>[x] builds</li><li>[ ] tests pass </li></ul> |  <ul><li>[x] builds</li><li>[ ] tests pass </li></ul>    |  <ul><li>[ ] builds</li><li>[ ] tests pass </li></ul>   |  <ul><li>[ ] builds</li><li>[ ] tests pass </li></ul>   |
 | Structured   | <ul><li>[ ] builds</li><li>[ ] tests pass </li></ul> |  <ul><li>[ ] builds</li><li>[ ] tests pass </li></ul>    |  <ul><li>[ ] builds</li><li>[ ] tests pass </li></ul>   |  <ul><li>[ ] builds</li><li>[ ] tests pass </li></ul>   |
 | ATS Physics   | <ul><li>[x] builds</li><li>[ ] tests pass </li></ul> |  <ul><li>[ ] builds</li><li>[ ] tests pass </li></ul>    |  <ul><li>[ ] builds</li><li>[ ] tests pass </li></ul>   |  <ul><li>[ ] builds</li><li>[ ] tests pass </li></ul>   |
 | I/O   | <ul><li>[x] builds</li><li>[ ] tests pass </li></ul> |  <ul><li>[ ] builds</li><li>[ ] tests pass </li></ul>    |  <ul><li>[ ] builds</li><li>[ ] tests pass </li></ul>   |  <ul><li>[ ] builds</li><li>[ ] tests pass </li></ul>   |
