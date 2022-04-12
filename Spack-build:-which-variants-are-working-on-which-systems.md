@@ -8,6 +8,7 @@
 | I/O   | <ul><li>[x] builds</li><li>[ ] tests pass </li></ul> |  <ul><li>[x] builds</li><li>[ ] tests pass </li></ul>    |  <ul><li>[ ] builds</li><li>[ ] tests pass </li></ul>   |  <ul><li>[ ] builds</li><li>[ ] tests pass </li></ul>   |
 | Data Model   | <ul><li>[x] builds</li><li>[ ] tests pass </li></ul> |  <ul><li>[x] builds</li><li>[ ] tests pass </li></ul>    |  <ul><li>[ ] builds</li><li>[ ] tests pass </li></ul>   |  <ul><li>[ ] builds</li><li>[ ] tests pass </li></ul>   |
 | Mesh Framework   | <ul><li>[ ] builds</li><li>[ ] tests pass </li></ul> |  <ul><li>[ ] builds</li><li>[ ] tests pass </li></ul>    |  <ul><li>[ ] builds</li><li>[ ] tests pass </li></ul>   |  <ul><li>[ ] builds</li><li>[ ] tests pass </li></ul>   |
+| Tests Off   | <ul><li>[ ] builds</li><li>[ ] tests pass </li></ul> |  <ul><li>[ ] builds</li><li>[ ] tests pass </li></ul>    |  <ul><li>[ ] builds</li><li>[ ] tests pass </li></ul>   |  <ul><li>[ ] builds</li><li>[ ] tests pass </li></ul>   |
 
 **Legend**
 
@@ -26,6 +27,8 @@ I/O: `+silo`
 Data Model: `data_model=tpetra`
 
 Mesh Framework: `mesh_framework=moab`
+
+Tests Off: `-tests`
 
 **Notes**
 
