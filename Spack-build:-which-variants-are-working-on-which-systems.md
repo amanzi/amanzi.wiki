@@ -12,7 +12,7 @@
 
 **Legend**
 
-Default:  `data_model=eptra` + `mesh_type=unstructured` + `mesh_framework=mstk` + `+hypre` + `+shared`
+Default:  `data_model=eptra` + `mesh_type=unstructured` + `mesh_framework=mstk` + `+hypre` + `+shared` + `+tests`
 
 Static: `-shared`
 
