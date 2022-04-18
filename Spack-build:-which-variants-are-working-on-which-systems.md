@@ -1,4 +1,4 @@
-| Variant      | LANL Darwin | Cori (NERSC) | Mac Laptop | Piquillo (T5) |
+| Variant      | Darwin (LANL) | Cori (NERSC) | Mac Laptop | Piquillo (T5) |
 | :---         |     :---:      |     :---:      | :---:      |     ---: |
 | Default   | <ul><li>[x] builds</li><li>[ ] tests pass </li></ul> |  <ul><li>[x] builds</li><li>[ ] tests pass </li></ul>    |  <ul><li>[ ] builds</li><li>[ ] tests pass </li></ul>   |   <ul><li>[ ] builds</li><li>[ ] tests pass </li></ul>    |
 | Static   | <ul><li>[ ] builds</li><li>[ ] tests pass </li></ul> |  N/A  |  <ul><li>[ ] builds</li><li>[ ] tests pass </li></ul>   |  <ul><li>[ ] builds</li><li>[ ] tests pass </li></ul>   |
