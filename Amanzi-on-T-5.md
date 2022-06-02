@@ -17,7 +17,7 @@ This leads to
 
     numa(155)$ module list
     Currently Loaded Modulefiles:
-    1) cmake/3.20.6   2) gcc/11.2.0   3) openmpi/4.0.4/gcc-11.2.0   4) Anaconda3/2019.10[moulton@cn622 richards]$ module list
+    1) cmake/3.20.6   2) gcc/11.2.0   3) openmpi/4.0.4/gcc-11.2.0   4) Anaconda3/2019.10
 
 ## Build with bootstrap.sh
 Quickstart by building the TPLs and Amanzi in place, where you cloned the repo,
