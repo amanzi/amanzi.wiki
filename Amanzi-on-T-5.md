@@ -11,7 +11,7 @@ To build Amanzi we need cmake, a compiler (e.g, gcc, clang), and an MPI (e.g., o
 
 Finally we need a python3 in our path, so load 
 
-   module load Anaconda3/2019.10
+    module load Anaconda3/2019.10
 
 This leads to
 
