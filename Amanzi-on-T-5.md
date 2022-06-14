@@ -2,22 +2,21 @@ There are quirks with builds on any system, such as uncertainty on which mpi and
 
 ## Modules (recommended)
 
-To build Amanzi we need cmake, a compiler (e.g, gcc, clang), and an MPI (e.g., openmpi, mpich, etc.).  There are a lot of options here so not sure how to find the right one.  We'll start with something that looks standard, and see what happens.
+To build Amanzi we need cmake, a compiler (e.g, gcc, clang), and an MPI (e.g., openmpi, mpich, etc.).  But first we need a python3 in our path, so load
+
+    module load Anaconda3/2019.10
+
+We'll start with something that looks standard for cmake and compilers, and see what happens.
 
     module load cmake/3.20.6
     module load gcc/11.2.0
     module load openmpi/4.0.4/gcc-11.2.0
 
-
-Finally we need a python3 in our path, so load 
-
-    module load Anaconda3/2019.10
-
 This leads to
 
     numa(155)$ module list
     Currently Loaded Modulefiles:
-    1) cmake/3.20.6   2) gcc/11.2.0   3) openmpi/4.0.4/gcc-11.2.0   4) Anaconda3/2019.10
+    1) Anaconda3/2019.10 2) cmake/3.20.6   3) gcc/11.2.0   4) openmpi/4.0.4/gcc-11.2.0   
 
 ## Build with bootstrap.sh
 Quickstart by building the TPLs and Amanzi in place, where you cloned the repo,
