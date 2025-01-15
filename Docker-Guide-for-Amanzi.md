@@ -49,11 +49,11 @@ If we define a few environment variables the use of these options in the _docker
 
 leads to a command like,
 ```
-docker run --rm -v $HOST_MNT:$CONT_MNT:delegated -w $CONT_PWD metsi/amanzi:master-latest amanzi --xml_file=<XML_INPUT_FILE>
+docker run --rm -v $HOST_MNT:$CONT_MNT:cached -w $CONT_PWD metsi/amanzi:master-latest amanzi --xml_file=<XML_INPUT_FILE>
 ```
 To run in parallel with mpirun the command would be,
 ```
-docker run --rm -v $HOST_MNT:$CONT_MNT:delegated -w $CONT_PWD metsi/amanzi:master-latest mpirun -n 4 amanzi --xml_file=<XML_INPUT_FILE>
+docker run --rm -v $HOST_MNT:$CONT_MNT:cached -w $CONT_PWD metsi/amanzi:master-latest mpirun -n 4 amanzi --xml_file=<XML_INPUT_FILE>
 ```
 To use the script to run the tutorial problem, the script encapsulates most of the arguments,
 
@@ -66,7 +66,7 @@ To use the script to run the tutorial problem, the script encapsulates most of t
     CONT_MNT=/home/amanzi_usr/work
     CONT_PWD=/home/amanzi_usr/work
 
-    docker run --rm -v $HOST_MNT:$CONT_MNT:delegated -w $CONT_PWD metsi/amanzi:master-latest amanzi --xml_file=amanzi_steady_linear-isv2.xml
+    docker run --rm -v $HOST_MNT:$CONT_MNT:cached -w $CONT_PWD metsi/amanzi:master-latest amanzi --xml_file=amanzi_steady_linear-isv2.xml
 
     ## Run your script
     sh ../../../Docker/run-amanzi-docker
